@@ -49,7 +49,7 @@ const CLIENTS = [
    {
     id: 5,
     name: "Chicken Spot",
-    src: "/images/minister_de_la_justice_logo.png",
+    src: "/images/minister_de_la_just_logo.png",
     fallbackInitials: "CS",
   },
 ] as const;
