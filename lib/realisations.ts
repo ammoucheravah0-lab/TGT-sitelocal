@@ -87,8 +87,8 @@ export const REALISATIONS: readonly Realisation[] = [
     category: "Restaurants & Cuisines",
     serviceSlug: "nettoyage-restaurants-cuisines",
     location: "Île-de-France",
-    beforeImage: "/images/realisations/plaque-cuisson-inox-avant.jpg",
-    afterImage: "/images/realisations/plaque-cuisson-inox-apres.jpg",
+    beforeImage: "/images/realisations/plaque-cuisson-inox-avant.jpeg",
+    afterImage: "/images/realisations/plaque-cuisson-inox-apres.jpeg",
     ratio: "3 / 4",
   },
   {
@@ -107,8 +107,8 @@ export const REALISATIONS: readonly Realisation[] = [
     category: "Vitres & Vitrines",
     serviceSlug: "nettoyage-des-vitres",
     location: "Paris",
-    beforeImage: "/images/realisations/facade-boutique-avant.jpg",
-    afterImage: "/images/realisations/facade-boutique-apres.jpg",
+    beforeImage: "/images/realisations/facade-boutique-avant.jpeg",
+    afterImage: "/images/realisations/facade-boutique-apres.jpeg",
     ratio: "3 / 4",
   },
   {
@@ -117,8 +117,8 @@ export const REALISATIONS: readonly Realisation[] = [
     category: "Remise en état & Sols",
     serviceSlug: "remise-en-etat-sols",
     location: "Île-de-France",
-    beforeImage: "/images/realisations/decapage-sols-sanitaires-avant.jpg",
-    afterImage: "/images/realisations/decapage-sols-sanitaires-apres.jpg",
+    beforeImage: "/images/realisations/decapage-sols-sanitaires-avant.jpeg",
+    afterImage: "/images/realisations/decapage-sols-sanitaires-apres.jpeg",
     ratio: "3 / 4",
   },
 ];
